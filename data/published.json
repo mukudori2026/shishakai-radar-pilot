@@ -1,1 +1,18 @@
-{"published": []}
+{
+  "published": [
+    {
+      "type": "screening_window",
+      "movieTitle": "ユニコーンを轢いた",
+      "organizer": "シネマカフェ",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "eventDate": "2026-12-23T19:00:00+09:00",
+      "venue": "イマジカ第一試写室",
+      "slots": "5組10名",
+      "conditions": ["応募は1組2名のみ"],
+      "sourceUrl": "https://www.cinemacafe.net/article/2026/12/04/114680.html",
+      "status": "published",
+      "verifiedAt": "2026-12-04",
+      "issue": 2
+    }
+  ]
+}
